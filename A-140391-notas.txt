@@ -1,0 +1,63 @@
+NOME: Diego Nunes
+NMEC: 140391
+
+$ pwd
+/workspaces/LABINFO-04-26-27
+
+$ ls -la
+total 16
+drwxrwxrwx ... README.md
+...
+
+$ cat README.md
+
+Tarefa 1
+
+$ touch identificacao.txt
+git status
+git add identificacao.txt
+git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+git push
+
+
+Tarefa 2 
+
+mkdir js
+mkdir css
+cd js
+echo "//ficheiro de script" > script.js
+touch ../css/style.css
+cd ..
+pwd
+history > cmdsTarefa2.txt
+git add js/script.js css/style.css cmdsTarefa2.txt
+git commit -m "2ª tarefa concluída: pastas js e css criadas."
+git push origin main
+
+Tarefa 3
+
+cd /home/diegonunes/Secretária
+mkdir -p Projetos
+cd Projetos
+git clone https://github.com/nunes0312/LABINFO-04-26-27.git
+cd LABINFO-04-26-27
+git status
+git add index.html
+git commit -m "3ª tarefa concluída"
+git push origin main
+
+Tarefa 4
+
+git status
+git add index.html
+git commit -m "4ª tarefa"
+git push origin main
+
+Tarefa 5
+
+git add index.html js/script.js
+git commit -m "5ª tarefa cumprida"
+git push origin main
+
+
+
